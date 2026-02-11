@@ -1,0 +1,24 @@
+p {
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+}
+
+.parrafo {
+    color: green;
+    font-size: 16px;
+}
+
+.bg {
+    background-color: yellow;
+}
+
+
+form .error {
+    border: 1px solid red;
+}
+
+.tareas {
+    margin-top: 20px;
+    width: 200px;
+    border-top: 1px black solid;
+}
